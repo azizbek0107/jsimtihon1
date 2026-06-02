@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Proxima Nova", sans-serif;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+nav ul{
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    display: flex;
+}
+nav a{
+    text-decoration: none;
+    font-weight: 500;
+}
+body.dark nav a{
+    color: #fff;
+}
+.nav-links li a{
+    position: relative;
+    text-decoration: none;
+    color: #000;
+    padding-bottom: 5px;
+}
+.nav-links li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #FC9918;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+.nav-links li a:hover::after{
+    transform: scaleX(1);
+}
+nav .darklight{
+    width: 80px;
+    padding: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 1px 1px 10px rgba(128, 128, 128, 0.431);
+    position: relative;
+}
+nav .darklight span{
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color:gray;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+}
+body.dark .darklight span{
+    left: 40px;
+}
+body.dark{
+    background-color: #202020;
+    color: #fff;
+}
+.poick{
+    display: flex;
+    gap: 40px;
+}
+.poick i{
+    font-size: 20px;
+}
+.madalbtn{
+    padding: 10px 30px;
+    background: none;
+    border: solid 1px #F14A16;
+    border-radius: 15px;
+    color: #F14A16;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.madalbtn:hover{
+    background-color: #F14A16;
+    color: #fff;
+}
+.madal{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    transform: scale(0);
+}
+.madal .form{
+    text-align: center;
+    width: 400px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+.madal.active{
+    transform: scale(1);
+}
+.hero .container{
+    background-image: url("../img/orqafon.png");
+    background-repeat: no-repeat;
+    background-position: right -100px;
+    background-size: 60%;
+    min-height: 76.5vh;
+    align-items: center;
+    
+}
+.heroInfo{
+    margin-bottom: 40px;
+    width: 50%;
+}
+.span-title{
+    color: #F14A16;
+    font-size: 60px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+.heroInfo h1{
+    font-size: 60px;
+    font-weight:600;
+    margin-bottom: 30px;
+    line-height: 1;
+}
+.heroInfo h1 span{
+    color: #F14A16;
+}
+.heroInfo p{
+    width: 100%;
+    font-size: 22px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #A4A4A4;
+}
+.btns{
+    display: flex;
+    gap: 20px;
+}
+.btns .btnshop{
+    padding: 15px 40px;
+    background-color: #F14A16;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.btns .btnshop:hover{
+    background:none;
+    border: solid 1px #F14A16;
+    color: #F14A16;
+}
+.btns .btnadd{
+    padding: 15px 40px;
+    background-color: #F14A16;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.btns .btnadd:hover{
+    border: solid 1px #F14A16;
+    background:none;
+    color: #F14A16;
+}
+.shops{
+    display: flex;
+    gap: 30px;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.card1{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    padding: 20px;
+    width: 270px;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        to right,
+        rgba(205, 203, 203, 0.8),
+        rgba(255, 255, 255, 0.1)
+    );
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.card1 img{
+    position: absolute;
+    top: -40px;
+    left: 80px;
+    width: 90px;
+    display: block;
+}
+.card1-info{
+margin-top: 60px;
+}
+.card-name{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.precies{
+    display: flex;
+    gap: 20px;
+}
+span{
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+}
+span:first-child{
+    color: #F14A16;
+}
